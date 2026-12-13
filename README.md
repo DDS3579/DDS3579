@@ -142,6 +142,58 @@ Leading a 56+ member student club at National School of Sciences — organizing 
 </tr>
 </table>
 
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=3" />
+
+<div align="center">
+
+## ⚔️ Hackathon History
+
+<img src="https://img.shields.io/badge/Hackathons_Awarded-5-667EEA?style=for-the-badge&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Podium_Finishes-4-667EEA?style=for-the-badge&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Total_Awards-7-9F7AEA?style=for-the-badge&labelColor=1a1a2e" />
+
+</div>
+
+<table width="100%">
+<tr>
+<th width="60%" align="left">Hackathon</th>
+<th width="40%" align="center">Achievements</th>
+</tr>
+<tr>
+<td><b>Catalyst Hackathon 2026</b><br><sub>By Kathmandu Metropolitan City • Sunway College</sub></td>
+<td align="center">
+<img src="https://img.shields.io/badge/🥇_1st_Place-667EEA?style=flat-square" alt="1st Place" />
+</td>
+</tr>
+<tr>
+<td><b>Global College Hackathon 2026</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/🥈_2nd_Place-9F7AEA?style=flat-square" alt="2nd Place" />
+</td>
+</tr>
+<tr>
+<td><b>DeerHack School Edition 2025</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/🥈_2nd_Place-9F7AEA?style=flat-square" alt="2nd Place" />
+<img src="https://img.shields.io/badge/🎨_Best_UI%2FUX-764BA2?style=flat-square" alt="Best UI/UX" />
+</td>
+</tr>
+<tr>
+<td><b>CyberUtsav Kathmandu Edition 2025</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/🥈_2nd_Place-9F7AEA?style=flat-square" alt="2nd Place" />
+<img src="https://img.shields.io/badge/🎨_Best_UI%2FUX-764BA2?style=flat-square" alt="Best UI/UX" />
+</td>
+</tr>
+<tr>
+<td><b>BNKS Hackathon 2026</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/💡_Best_Idea-764BA2?style=flat-square" alt="Best Idea" />
+</td>
+</tr>
+</table>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=3" />
 
 <div align="center">
